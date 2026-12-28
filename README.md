@@ -9,7 +9,7 @@ idk
 maybe message me on osu! (ign: aidenosuexe) or something
 
 # follow me on:
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=YouTube)](https://youtube.com/@kairo_osu)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=YouTube)](https://youtube.com/@windowscat_aiden)
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Twitch)](https://www.twitch.tv/kairoosu99)
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=osu!)](https://osu.ppy.sh/users/36149595)
 ### (you can click them!)
